@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛡️ TBH Trainer — TaskBar Hero v1.3.2
+# 🛡️ TBH Trainer — TaskBar Hero
 
 **Standalone Native x64 Desktop Trainer & Automation Suite for *TaskBar Hero***
 
@@ -21,9 +21,9 @@
 ## 📸 Preview
 
 <div align="center">
-  <img src="assets/image.png" alt="TBH v1.3.2 Trainer UI Preview alongside TaskBar Hero" width="100%" />
+  <img src="assets/image.png" alt="TBH Trainer UI Preview alongside TaskBar Hero" width="100%" />
   <br />
-  <sub><b>TBH v1.3.2 Trainer</b> running alongside <i>TaskBar Hero</i> — showing live Hero/Enemy HP telemetry, active hooks, and the Midnight Slate theme.</sub>
+  <sub><b>TBH Trainer</b> running alongside <i>TaskBar Hero</i> — showing live Hero/Enemy HP telemetry, active hooks, and the Midnight Slate theme.</sub>
 </div>
 
 ---
@@ -317,7 +317,7 @@ The trainer binary is produced by a custom PowerShell + `csc.exe` (`.NET Framewo
 ### Requirements
 - **OS:** Windows 10 / 11 (64-bit)
 - **Runtime:** .NET Framework 4.x *(built into Windows 10/11)*
-- **Target Game:** *TaskBar Hero* (`v1.3.2`, `TaskBarHero.exe`)
+- **Target Game:** *TaskBar Hero* (`TaskBarHero.exe`)
 
 ### How to Use
 1. Download the latest executable from the [**Releases**](../../releases) page.
