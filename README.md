@@ -322,7 +322,7 @@ The trainer binary is produced by a custom PowerShell + `csc.exe` (`.NET Framewo
 ### How to Use
 1. Download the latest executable from the [**Releases**](../../releases) page.
 2. Launch **TaskBar Hero** (`TaskBarHero.exe`).
-3. Run `TBHTrainer.exe` *(run as Administrator if the game is running elevated)*.
+3. Run `TBH-Trainer-v1.3.2.exe` *(run as Administrator if the game is running elevated)*.
 4. Confirm the header status turns green: `Attached TaskBarHero.exe (PID ...)`.
 5. Toggle features as needed, use the top-right search box to filter, or click **`Restore All`** before closing to cleanly revert all memory hooks.
 
