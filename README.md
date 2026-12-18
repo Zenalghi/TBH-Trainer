@@ -4,13 +4,13 @@
 
 **Standalone Native x64 Desktop Trainer & Automation Suite for *TaskBar Hero***
 
-[![Game Version](https://img.shields.io/badge/TaskBar%20Hero-v1.3.2-38BDF8?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/)
+[![Latest Release](https://img.shields.io/github/v/release/Zenalghi/TBH-Trainer?style=for-the-badge&logo=github&label=Latest&color=38BDF8)](https://github.com/Zenalghi/TBH-Trainer/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078D6?style=for-the-badge&logo=windows&logoColor=white)](#requirements)
 [![Framework](https://img.shields.io/badge/.NET%20Framework-4.x%20WPF-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](#architecture--security)
 [![Engine](https://img.shields.io/badge/Engine-Native%20Win32%20%2B%20x64%20Hooks-10B981?style=for-the-badge)](#architecture--security)
 [![Payload](https://img.shields.io/badge/Vault-AES--256--CBC%20%2B%20GZip-F59E0B?style=for-the-badge&logo=letsencrypt&logoColor=white)](#modular-builder--security)
 [![Themes](https://img.shields.io/badge/UI%20Themes-9%20Built--in%20%2B%20Live%20Switch-A78BFA?style=for-the-badge)](#ui-themes--customization)
-[![Release](https://img.shields.io/badge/Release-Tester%20Build-EF4444?style=for-the-badge&logo=github&logoColor=white)](../../releases)
+[![Downloads](https://img.shields.io/github/downloads/Zenalghi/TBH-Trainer/total?style=for-the-badge&logo=github&label=Downloads&color=EF4444)](https://github.com/Zenalghi/TBH-Trainer/releases)
 
 *Zero-dependency standalone `.exe` built with WPF and a native Win32 memory engine — featuring real-time HP telemetry, AOB-resilient x64 hooks, smart QoL automation, and live theme switching.*
 
@@ -21,9 +21,10 @@
 ## 📸 Preview
 
 <div align="center">
-  <img src="assets/image.png" alt="TBH Trainer UI Preview alongside TaskBar Hero" width="100%" />
+  <img src="assets/image%201.4.0-a.png" alt="TBH Trainer — Combat & Survival page" width="49%" />
+  <img src="assets/image%201.4.0-b.png" alt="TBH Trainer — Automation & QoL page" width="49%" />
   <br />
-  <sub><b>TBH Trainer</b> running alongside <i>TaskBar Hero</i> — showing live Hero/Enemy HP telemetry, active hooks, and the Midnight Slate theme.</sub>
+  <sub><b>TBH Trainer</b> — <i>Combat & Survival</i> (left) and <i>Automation & QoL</i> (right) pages.</sub>
 </div>
 
 ---
@@ -44,7 +45,7 @@
 ## 🧩 Detailed Trainer Features
 
 > [!NOTE]
-> **Public Tester Release Notice:** Public tester builds released in the **Releases** tab may include a curated subset of verified features for stability testing (e.g., *Hero Ptr Hook*, *Infinite Hero HP*, *Zero Skill Cooldown*, *Fast Hero Revive*, and *Fast Auto-Open Chest Speed*), while the full trainer catalog supports all modules documented below.
+> **Public Tester Release Notice:** Builds published in the [**Releases**](https://github.com/Zenalghi/TBH-Trainer/releases) tab may include only a curated subset of verified features. The exact feature list, supported game version, and changelog for each build are in that release's notes. The full catalog below describes all modules the trainer supports.
 
 ### ⚙️ Header & Core Controls
 
@@ -320,9 +321,9 @@ The trainer binary is produced by a custom PowerShell + `csc.exe` (`.NET Framewo
 - **Target Game:** *TaskBar Hero* (`TaskBarHero.exe`)
 
 ### How to Use
-1. Download the latest executable from the [**Releases**](../../releases) page.
+1. Download the `.exe` from the [**Latest Release**](https://github.com/Zenalghi/TBH-Trainer/releases/latest) (older versions: [all releases](https://github.com/Zenalghi/TBH-Trainer/releases)). Check the release notes for the supported *TaskBar Hero* version.
 2. Launch **TaskBar Hero** (`TaskBarHero.exe`).
-3. Run `TBH-Trainer-v1.3.2.exe` *(run as Administrator if the game is running elevated)*.
+3. Run the downloaded `TBH-Trainer-*.exe` *(run as Administrator if the game is running elevated)*.
 4. Confirm the header status turns green: `Attached TaskBarHero.exe (PID ...)`.
 5. Toggle features as needed, use the top-right search box to filter, or click **`Restore All`** before closing to cleanly revert all memory hooks.
 
