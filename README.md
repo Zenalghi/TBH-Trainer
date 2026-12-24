@@ -21,10 +21,15 @@
 ## 📸 Preview
 
 <div align="center">
-  <img src="assets/image%201.4.0-a.png" alt="TBH Trainer — Combat & Survival page" width="49%" />
-  <img src="assets/image%201.4.0-b.png" alt="TBH Trainer — Automation & QoL page" width="49%" />
+  <img src="assets/trainer-verified.jpg" alt="TBH Trainer running alongside TaskBar Hero" width="100%" />
   <br />
-  <sub><b>TBH Trainer</b> — <i>Combat & Survival</i> (left) and <i>Automation & QoL</i> (right) pages.</sub>
+  <sub><b>TBH Trainer</b> running alongside <i>TaskBar Hero</i> — live Hero/Enemy HP telemetry, preset bar, feature tabs, and the Midnight Slate theme.</sub>
+  <br /><br />
+  <img src="assets/Access-verify-trainer.png" alt="TBH Trainer Access Verification dialog" width="100%" />
+  <br />
+  <sub><b>Access Verification</b> — HWID-locked license: enter an Access Key or send an access request.</sub>
+  <br /><br />
+  🎬 <a href="assets/Preview_TBHTrainer.mp4"><b>Watch the demo video</b></a>
 </div>
 
 ---
@@ -36,6 +41,8 @@
 | **🔌 Zero-Dependency Native Engine** | Single self-contained `x64` executable using WPF + direct Win32 process APIs — no Cheat Engine or external runtime installer required. |
 | **🎯 Auto-Attach & Hook Adoption** | Automatically detects `TaskBarHero.exe`, resolves `GameAssembly.dll` + AOB patterns with caching, and safely adopts existing hooks on re-attach. |
 | **📊 Live Telemetry & Search** | Real-time **Hero HP** and **Target Enemy HP** progress bars (500ms polling), live hook/debug counters, and instant **Search Filter** by cheat name or ID. |
+| **🔑 HWID-Locked Access** | On first launch an **Access Verification** dialog shows your PC's HWID (`Copy HWID`). Enter an **Access Key** and click *Verify & Open Trainer*, or send an access request (name + optional note) to the admin. UI language switchable (`EN`). |
+| **💾 Presets** | **Auto-Enable Preset on Attach** with `Save Preset` / `Apply Preset` restores your favourite cheats automatically when the game attaches. |
 | **🔗 Dependency-Aware Activation** | Automatically enables required parent/master hooks when toggling child options, and safely restores all patched bytes via **Restore All**. |
 | **🎨 9 Curated Themes + Live Switcher** | Includes 7 dark & 2 light themes with persistent user preferences (`%LocalAppData%\TBHTrainer\theme.txt`), or locked single-theme builds. |
 | **🔐 Modular Builder & Encrypted Vault** | Interactive CLI tree customizer compiles only selected features into a stripped binary with per-build **GZip + AES-256-CBC** encrypted payloads. |
@@ -50,6 +57,10 @@
 ### ⚙️ Header & Core Controls
 
 - **`Hero Ptr Hook [19]`** — Master Hero pointer hook in the top bar; exposes live Hero stats and serves as the foundation for Hero telemetry.
+- **`EN`** — Language toggle.
+- **Preset Bar** — `Auto-Enable Preset on Attach`, `Save Preset`, `Apply Preset`.
+- **Tabs** — `Combat & Survival`, `Economy & Progression`, `Automation & QoL`, `Unlockers`, `System & Visuals`, `Untested`.
+- **Status Bar** — Last action line, `Copy Line`, `Log (n)`, license info, active theme, and detected game version.
 - **`Theme`** — Opens the live theme selector dialog *(available when compiled in `Allow User Theme Switch` mode)*.
 - **`Re-Attach`** — Manually rescans and re-attaches to `TaskBarHero.exe` (useful after restarting the game).
 - **`Restore All`** — Safely disables every active hook and restores all modified game memory back to original vanilla bytes.
@@ -323,7 +334,7 @@ The trainer binary is produced by a custom PowerShell + `csc.exe` (`.NET Framewo
 ### How to Use
 1. Download the `.exe` from the [**Latest Release**](https://github.com/Zenalghi/TBH-Trainer/releases/latest) (older versions: [all releases](https://github.com/Zenalghi/TBH-Trainer/releases)). Check the release notes for the supported *TaskBar Hero* version.
 2. Launch **TaskBar Hero** (`TaskBarHero.exe`).
-3. Run the downloaded `TBH-Trainer-*.exe` *(run as Administrator if the game is running elevated)*.
+3. Run the downloaded `TBH-Trainer-*.exe` *(run as Administrator if the game is running elevated)*. On first launch, complete **Access Verification**: copy your HWID, then enter your Access Key (or send an access request).
 4. Confirm the header status turns green: `Attached TaskBarHero.exe (PID ...)`.
 5. Toggle features as needed, use the top-right search box to filter, or click **`Restore All`** before closing to cleanly revert all memory hooks.
 
