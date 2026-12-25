@@ -2,19 +2,28 @@
 
 # 🛡️ TBH Trainer — TaskBar Hero
 
-**Standalone Native x64 Desktop Trainer & Automation Suite for *TaskBar Hero***
+**Standalone Windows x64 Trainer & AFK Automation Suite for *TaskBar Hero***
 
 [![Latest Release](https://img.shields.io/github/v/release/Zenalghi/TBH-Trainer?style=for-the-badge&logo=github&label=Latest&color=38BDF8)](https://github.com/Zenalghi/TBH-Trainer/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Zenalghi/TBH-Trainer/total?style=for-the-badge&logo=github&label=Downloads&color=10B981)](https://github.com/Zenalghi/TBH-Trainer/releases)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078D6?style=for-the-badge&logo=windows&logoColor=white)](#requirements)
-[![Framework](https://img.shields.io/badge/.NET%20Framework-4.x%20WPF-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](#architecture--security)
-[![Engine](https://img.shields.io/badge/Engine-Native%20Win32%20%2B%20x64%20Hooks-10B981?style=for-the-badge)](#architecture--security)
-[![Payload](https://img.shields.io/badge/Vault-AES--256--CBC%20%2B%20GZip-F59E0B?style=for-the-badge&logo=letsencrypt&logoColor=white)](#modular-builder--security)
-[![Themes](https://img.shields.io/badge/UI%20Themes-9%20Built--in%20%2B%20Live%20Switch-A78BFA?style=for-the-badge)](#ui-themes--customization)
-[![Downloads](https://img.shields.io/github/downloads/Zenalghi/TBH-Trainer/total?style=for-the-badge&logo=github&label=Downloads&color=EF4444)](https://github.com/Zenalghi/TBH-Trainer/releases)
+[![Framework](https://img.shields.io/badge/.NET%20Framework-4.x%20WPF-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](#requirements)
+[![Themes](https://img.shields.io/badge/UI%20Themes-9%20Built--in%20%7C%20EN%20%2F%20ID-A78BFA?style=for-the-badge)](#ui-themes--customization)
+[![Buy License](https://img.shields.io/badge/Ko--fi-All--Access%20%2415-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/s/34d2a1b1a3)
 
-*Zero-dependency standalone `.exe` built with WPF and a native Win32 memory engine — featuring real-time HP telemetry, AOB-resilient x64 hooks, smart QoL automation, and live theme switching.*
+*Standalone Windows x64 trainer for **TaskBar Hero** — **no Cheat Engine required**. Built for both dungeon pushing and long AFK farming sessions, with a **bilingual UI (`EN` / `ID`)**, **9 switchable themes**, live Hero/Enemy HP meters, search filter, and **one-click auto-apply presets**.*
+
+> **Download:** Grab `TBHTrainer_Licensed.exe` from the [**Latest Release**](https://github.com/Zenalghi/TBH-Trainer/releases/latest) *(all versions: [Releases](https://github.com/Zenalghi/TBH-Trainer/releases))*.
+> **Buy License Key ($15 One-Time / Instant 24/7 Claim):** [ko-fi.com/s/34d2a1b1a3](https://ko-fi.com/s/34d2a1b1a3)
 
 </div>
+
+---
+
+## 🎬 Video Guides
+
+- **Showcase — Insane AFK & Combat Results:** [https://youtu.be/0wY5N4SY41o](https://youtu.be/0wY5N4SY41o)
+- **Full AFK Automation Guide (Auto-Stash, Cube, Chests & More):** [https://youtu.be/zDBZaz3mse0](https://youtu.be/zDBZaz3mse0)
 
 ---
 
@@ -23,13 +32,11 @@
 <div align="center">
   <img src="assets/trainer-verified.jpg" alt="TBH Trainer running alongside TaskBar Hero" width="100%" />
   <br />
-  <sub><b>TBH Trainer</b> running alongside <i>TaskBar Hero</i> — live Hero/Enemy HP telemetry, preset bar, feature tabs, and the Midnight Slate theme.</sub>
+  <sub><b>TBH Trainer (All-Access)</b> running alongside <i>TaskBar Hero</i> — live Hero/Enemy HP telemetry, preset bar, feature tabs, and the Midnight Slate theme.</sub>
   <br /><br />
-  <img src="assets/Access-verify-trainer.png" alt="TBH Trainer Access Verification dialog" width="100%" />
+  <img src="assets/Access-verify-key-trainer.png" alt="TBH Trainer Access Verification and Ko-fi license claim dialog" width="100%" />
   <br />
-  <sub><b>Access Verification</b> — HWID-locked license: enter an Access Key or send an access request.</sub>
-  <br /><br />
-  🎬 <a href="assets/Preview_TBHTrainer.mp4"><b>Watch the demo video</b></a>
+  <sub><b>Access Verification</b> — HWID-locked license dialog with direct <i>Open Ko-fi Shop</i>, <i>Instant Claim (24/7)</i>, manual Access Key entry, and Access Request submission.</sub>
 </div>
 
 ---
@@ -38,49 +45,60 @@
 
 | Capability | Description |
 | :--- | :--- |
-| **🔌 Zero-Dependency Native Engine** | Single self-contained `x64` executable using WPF + direct Win32 process APIs — no Cheat Engine or external runtime installer required. |
-| **🎯 Auto-Attach & Hook Adoption** | Automatically detects `TaskBarHero.exe`, resolves `GameAssembly.dll` + AOB patterns with caching, and safely adopts existing hooks on re-attach. |
-| **📊 Live Telemetry & Search** | Real-time **Hero HP** and **Target Enemy HP** progress bars (500ms polling), live hook/debug counters, and instant **Search Filter** by cheat name or ID. |
-| **🔑 HWID-Locked Access** | On first launch an **Access Verification** dialog shows your PC's HWID (`Copy HWID`). Enter an **Access Key** and click *Verify & Open Trainer*, or send an access request (name + optional note) to the admin. UI language switchable (`EN`). |
-| **💾 Presets** | **Auto-Enable Preset on Attach** with `Save Preset` / `Apply Preset` restores your favourite cheats automatically when the game attaches. |
-| **🔗 Dependency-Aware Activation** | Automatically enables required parent/master hooks when toggling child options, and safely restores all patched bytes via **Restore All**. |
-| **🎨 9 Curated Themes + Live Switcher** | Includes 7 dark & 2 light themes with persistent user preferences (`%LocalAppData%\TBHTrainer\theme.txt`), or locked single-theme builds. |
-| **🔐 Modular Builder & Encrypted Vault** | Interactive CLI tree customizer compiles only selected features into a stripped binary with per-build **GZip + AES-256-CBC** encrypted payloads. |
+| **🔌 Standalone Native Engine** | Single `x64` executable using WPF + Win32 APIs — **no Cheat Engine** or extra runtime installer required. |
+| **☁️ Cloud Payload & Updates** | No local cheat payload is stored inside the `.exe`; scripts and offsets are delivered encrypted in memory from the cloud server, so game updates rarely require re-downloading. |
+| **🎯 Auto-Attach & Live Telemetry** | Automatically attaches to `TaskBarHero.exe`, displays real-time **Hero HP** and **Target Enemy HP** bars, live hook/debug counters, and an instant **Filter** box by name or ID. |
+| **🔑 HWID-Locked License & 24/7 Claim** | Secure **1 PC (HWID)** licensing with **Instant 24/7 Ko-fi Claim**, manual Access Key verification, or **Send Access Request** directly inside the app. |
+| **💾 Auto-Apply Presets** | Configure your favorite toggles and values once, click **`Save Preset`**, and enable **`Auto-Enable Preset on Attach`** for hands-free next sessions. |
+| **🌐 Bilingual UI (`EN` / `ID`)** | Switch between **English** and **Indonesian** anytime from the top-right header toggle. |
+| **🎨 9 Built-in Themes** | Includes 7 dark & 2 light themes with live switching and persistent selection (`%LocalAppData%\TBHTrainer\theme.txt`). |
+| **🔗 Dependency-Aware & Safe Restore** | Automatically enables required parent/master hooks and cleanly reverts all patched memory back to vanilla with **`Restore All`**. |
 
 ---
 
-## 🧩 Detailed Trainer Features
+## 🧩 Included Features (All-Access Overview)
 
 > [!NOTE]
-> **Public Tester Release Notice:** Builds published in the [**Releases**](https://github.com/Zenalghi/TBH-Trainer/releases) tab may include only a curated subset of verified features. The exact feature list, supported game version, and changelog for each build are in that release's notes. The full catalog below describes all modules the trainer supports.
+> The exact supported game version and changelog for each build are listed in that release's notes on the [**Releases**](https://github.com/Zenalghi/TBH-Trainer/releases) page.
+
+| Category | Features |
+| :--- | :--- |
+| **Combat & Survival** | Infinite Hero HP, Zero Skill Cooldown (Hero Only), Unlimited Summons (Crossbow Turret & Flame Hydra), Move Speed Multiplier, Set Min Attack Speed, Monster Control (Full HP / Damage Mult / Instant Kill), Guaranteed 100% Crit (+ disable monster/boss crits), Fast Hero Revive Cooldown (all heroes) |
+| **Automation & QoL** | Smart Auto-Stash & Cross-Page Auto-Sort (Stash 1..7 + Material Stash, rarity High → Low, pause while Cube UI is open, periodic sweep), Auto-Synthesis Cube (Auto-Fill 9, Combine, Undo, Auto-Cycle 5 categories, Include Stash, Level Filter, Single/Continuous, Auto-Confirm result, ~20s anti-stuck timeout), Fast Wave & Stage Transition (+ closer enemy/boss spawn X), Fast Auto-Open Chests (incl. Shining Rift), Auto-Confirm Warning / Server Error Popups & *"No response / Retrying"* overlay |
+| **Economy & Progression** | Money Tools (Multiplier, Increase, Kill Setter, Rune Set/Infinite), EXP & Skill Multipliers, Skill Point Tools (Master, Setter, Infinite), Contamination Controls |
+| **Account Unlockers** | All Stash Slots (7 Tabs) & Inventory Slots, Outfits/Skins, Pets (+ passives), Heroes (incl. DLC), Material Stash *(use with caution if not owned)* |
+| **System & Visuals** | Speedguard Protection, Free Camera Zoom, Custom Taskbar Window Scale Unlocker, Giant/Tiny Unit Scale, Disable Screen Shake |
+
+---
+
+## 📖 Detailed Feature Reference
 
 ### ⚙️ Header & Core Controls
 
-- **`Hero Ptr Hook [19]`** — Master Hero pointer hook in the top bar; exposes live Hero stats and serves as the foundation for Hero telemetry.
-- **`EN`** — Language toggle.
-- **Preset Bar** — `Auto-Enable Preset on Attach`, `Save Preset`, `Apply Preset`.
-- **Tabs** — `Combat & Survival`, `Economy & Progression`, `Automation & QoL`, `Unlockers`, `System & Visuals`, `Untested`.
-- **Status Bar** — Last action line, `Copy Line`, `Log (n)`, license info, active theme, and detected game version.
-- **`Theme`** — Opens the live theme selector dialog *(available when compiled in `Allow User Theme Switch` mode)*.
+- **`Hero Ptr Hook [19]`** — Master Hero pointer hook in the top bar; exposes live Hero stats and feeds Hero telemetry.
+- **`EN` / `ID`** — Switch UI language between English and Indonesian anytime.
+- **`Theme`** — Opens the live theme selector dialog (9 themes).
 - **`Re-Attach`** — Manually rescans and re-attaches to `TaskBarHero.exe` (useful after restarting the game).
-- **`Restore All`** — Safely disables every active hook and restores all modified game memory back to original vanilla bytes.
-- **Telemetry Strip** — Displays real-time **HERO HP**, **TARGET ENEMY HP**, and an instant **`Filter cheats by name...`** filter bar.
+- **`Restore All`** — Safely disables every active hook and restores modified game memory back to vanilla state.
+- **Telemetry & Search Strip** — Real-time **HERO HP**, **TARGET ENEMY HP**, and instant **`Filter cheats by name...`** search box.
+- **Preset Bar** — **`Auto-Enable Preset on Attach`**, **`Save Preset`**, and **`Apply Preset`**.
+- **Tabs** — `Combat & Survival`, `Economy & Progression`, `Automation & QoL`, `Unlockers`, `System & Visuals`, `Untested`.
+- **Status Bar** — Last action line, **`Copy Line`**, **`Log (N)`**, license info, active theme, and detected game version.
 
 ---
 
-### 1. ⚔️ Combat & Hero
+### 1. ⚔️ Combat & Survival
 
 <details open>
-<summary><b>Hero Survival, Speed & Protection</b> — Survivability, cooldowns, summons, movement, and guard bypass</summary>
+<summary><b>Hero Survival, Speed & Protection</b> — Survivability, cooldowns, summons, and speed scaling</summary>
 
 | Feature | Type | Description |
 | :--- | :--- | :--- |
 | **Infinite Hero HP** | `Toggle` | Enables godmode and exposes live Hero HP pointers for the telemetry meter. |
 | **Zero Skill Cooldown (Hero Only)** | `Toggle` | Removes skill cooldown delays exclusively for your Hero without affecting enemies. |
 | **Unlimited Summons (Crossbow Turret & Flame Hydra)** | `Toggle` | Removes summon count restrictions for Crossbow Turrets and Flame Hydras. |
-| **Move Speed Multiplier** | `Toggle + Float` | Scales Hero movement speed with a customizable multiplier (default hint: `2.0`). |
-| **Set Min Atk Speed** | `Toggle + Float` | Enforces a minimum attack speed multiplier (default hint: `5.0`). |
-| **Anti-Cheat & Speedhack Guard Bypass** | `Toggle` | Bypasses internal game speedhack and anti-cheat guard checks. |
+| **Move Speed Multiplier** | `Toggle + Float` | Scales Hero movement speed with a customizable multiplier. |
+| **Set Min Atk Speed** | `Toggle + Float` | Enforces a minimum attack speed multiplier. |
 
 </details>
 
@@ -125,23 +143,10 @@
 
 ---
 
-### 2. 💰 Economy & Unlocks
+### 2. 💰 Economy & Progression
 
 <details>
-<summary><b>Account & Inventory Unlocks</b> — Stash tabs, skins, pets, heroes, and material stash</summary>
-
-| Feature | Type | Description |
-| :--- | :--- | :--- |
-| **Unlock All Stash Slots, 7 Stash Tabs & Inventory Slots** | `Toggle` | Expands and unlocks all inventory slots and all 7 normal stash pages. |
-| **Unlock All Outfits / Skins** | `Toggle` | Unlocks character outfits and cosmetic skins. |
-| **Unlock All Pets (+ Passive Stat Bonuses)** | `Toggle` | Unlocks all pets along with their passive stat bonuses. |
-| **Unlock All Heroes (Including DLC Heroes)** | `Toggle` | Grants access to all playable heroes, including DLC characters. |
-| **Unlock Material Stash (Caution if Not Owned)** | `Toggle` | Unlocks the Material Stash tab *(use cautiously on accounts that do not own it)*. |
-
-</details>
-
-<details>
-<summary><b>Money Cheat</b> — Multipliers, flat increases, kill-based setter, and rune-based methods</summary>
+<summary><b>Money Tools</b> — Multipliers, flat increases, kill-based setter, and rune-based methods</summary>
 
 | Feature | Type | Description |
 | :--- | :--- | :--- |
@@ -187,7 +192,7 @@
 
 ---
 
-### 3. 🤖 Automation
+### 3. 🤖 Automation & QoL
 
 <details>
 <summary><b>Fast Wave & Stage Transition</b> — Skip delays, control slow-mo timescale, and pull enemy spawns closer</summary>
@@ -206,25 +211,26 @@
 </details>
 
 <details>
-<summary><b>Fast Auto-Open Chest Speed</b> — Instant chest timers across Normal, Plaguelands, and Event stages</summary>
+<summary><b>Fast Auto-Open Chest Speed</b> — Instant chest timers across Normal, Plaguelands, Event & Shining Rift</summary>
 
 - **Master Toggle:** `Fast Auto-Open Chest Speed (Master)`
 - **Configurable Open Times (seconds)** for:
-  - Normal Stage: `Normal Chest` *(vanilla: 5.0+)*, `Stage Boss Chest` *(10.0+)*, `Act Boss Chest` *(15.0+)*
+  - Normal Stage: `Normal Chest`, `Stage Boss Chest`, `Act Boss Chest`
   - Plaguelands: `Normal Chest`, `Stage Boss Chest`, `Act Boss Chest`
   - Event Stage: `Normal Chest`, `Boss Chest`
+  - **Shining Rift** chest timers
   - `Open Box Animation Delay (s)` *(vanilla: 0.70s)*
 - **Force Unlock Auto-Open All Chests:** Overrides auto-open lock conditions so all chest tiers open automatically.
 
 </details>
 
 <details>
-<summary><b>Smart Auto-Stash & Auto-Sort</b> — Automated loot stashing & cross-page rarity sorting</summary>
+<summary><b>Smart Auto-Stash & Cross-Page Auto-Sort</b> — Automated loot stashing & rarity sorting</summary>
 
 - **Master Toggle:** `Smart Auto-Stash & Auto-Sort (Master)`
 - **Cross-Page Rarity Sorting:** `Auto-Sort Stash Across Pages (Rarity High -> Low)`, `Sort Items Button Mode` (single page vs. all pages `1..MaxTab`), and `Auto-Sort Locked Items Handling` (keep locked items pinned safely or sort them too).
 - **Tab & Page Behavior:** `Max Normal Stash Tab Limit` (`4..7`), `Auto-Switch Stash UI Tab`, `Always Start Filling From Stash 1`, and `Include Material Stash`.
-- **Smart Triggers & Safety:** `Auto-Stash on Chest Open / New Item`, `Delay After New Item (Frames)` (`1` to `60`), `Pause Auto-Stash while Cube UI Open`, plus optional `Periodic Background Sweep` (`30` to `180` frames).
+- **Smart Triggers & Safety:** `Auto-Stash on Chest Open / New Item`, `Delay After New Item (Frames)`, `Pause Auto-Stash while Cube UI Open`, plus optional `Periodic Background Sweep`.
 
 </details>
 
@@ -233,22 +239,49 @@
 
 - **Master Toggle:** `Auto-Synthesis Cube (Master)`
 - **Full Crafting Loop Controls:**
-  - `Auto-Fill 9 Items Automatically`
+  - `Auto-Fill 9 Items Automatically` & **`Include Stash`**
   - `Auto-Trigger Synthesis (Combine at 9/9)`
-  - `Auto-Undo / Clear Cube After Combine`
+  - `Auto-Confirm Result` & `Auto-Undo / Clear Cube After Combine`
   - `Auto-Stash Result After Undo` (moves synthesized results straight to Stash `1..Max`)
   - `Auto-Cycle 5 Categories` (loops through all 5 synthesis categories)
-- **Safety & Speed:** `Require Cube UI Window Open` (or run in background) and `Synthesis Step Speed (Frames)` from `5` *(Ultra Fast ~0.08s)* to `60` *(Slow ~1.0s)*.
+  - **`Level Filter`** & **`Single / Continuous`** synthesis mode
+- **Safety & Speed:** `Require Cube UI Window Open` (or run in background), `Synthesis Step Speed (Frames)`, and **`~20s` anti-stuck timeout**.
+
+</details>
+
+<details>
+<summary><b>Auto-Confirm Popups & Recovery</b> — Unattended AFK protection against interruptions</summary>
+
+- Automatically confirms **Warning / Server Error popups**.
+- Handles the ***"No response / Retrying"*** overlay so long AFK sessions keep running smoothly.
 
 </details>
 
 ---
 
-### 4. 🎮 Toys & Experimental
+### 4. 🔓 Unlockers
 
 <details>
-<summary><b>Fun, Camera & Desktop Toys</b> — Free camera zoom, window scale unlocker, giant/tiny units, and no screen shake</summary>
+<summary><b>Account & Inventory Unlocks</b> — Stash tabs, skins, pets, heroes, and material stash</summary>
 
+| Feature | Type | Description |
+| :--- | :--- | :--- |
+| **Unlock All Stash Slots, 7 Stash Tabs & Inventory Slots** | `Toggle` | Expands and unlocks all inventory slots and all 7 normal stash pages. |
+| **Unlock All Outfits / Skins** | `Toggle` | Unlocks character outfits and cosmetic skins. |
+| **Unlock All Pets (+ Passive Stat Bonuses)** | `Toggle` | Unlocks all pets along with their passive stat bonuses. |
+| **Unlock All Heroes (Including DLC Heroes)** | `Toggle` | Grants access to all playable heroes, including DLC characters. |
+| **Unlock Material Stash (Caution if Not Owned)** | `Toggle` | Unlocks the Material Stash tab *(use cautiously on accounts that do not own it)*. |
+
+</details>
+
+---
+
+### 5. 🖥️ System & Visuals
+
+<details>
+<summary><b>Speedguard, Camera & Desktop Visuals</b> — Protection, camera zoom, window scale, unit size, and shake toggle</summary>
+
+- **Speedguard Protection:** Bypasses internal game speedhack and anti-cheat guard checks.
 - **Free Camera Zoom (Ortho Size):** Supports `Original`, `Multiplier` (`>1` zoom out / `<1` zoom in), and `Custom Fixed Ortho`, with live `[Info] Vanilla Ortho Size` readout.
 - **Custom Taskbar Window Scale Unlocker:** Removes preset scale limits for the taskbar game window.
 - **Giant / Tiny Unit Scale:** Independent scale multipliers for **Hero**, **Monster & Boss**, and **Pet** units.
@@ -256,36 +289,16 @@
 
 </details>
 
-<details>
-<summary><b>Cube, Armor & Untested / Experimental</b> — Cube EXP, minimum armor, and experimental hooks</summary>
-
-- **Cube EXP Multiplier** (`Toggle + Float`) & **Set Cube EXP** (`Toggle + Float`).
-- **Set Min Armor** (`Toggle + Float`).
-- **Experimental Group (Master):** Contains experimental toggles including `Easy Drop Cooldown all Item??`, `Max Drop rate???`, `Max Cube Lv`, and `Full HP (Experimental)`.
-
-</details>
-
 ---
 
-### 5. 📦 Chest Modifier (Offline)
+### 6. 🧪 Untested / Experimental
 
 <details>
-<summary><b>Chest Item Grade & Level Modifier (Experimental / Offline Only)</b> — Customize chest drop rarity and item level</summary>
+<summary><b>Cube EXP, Armor, Experimental & Chest Modifier (Offline)</b></summary>
 
-- **Master Toggle:** `Chest Item Grade & Level Modifier (Master)` *(requires Experimental Group)*.
-- **Equipment Grade & Level Overrides:**
-  - `Equipment Grade Mode`: `Off` • `Minimum (Upgrade if Lower)` • `Exact Target`
-  - `Equipment Target Grade`: 10 tiers from `Common` (0) up to `Cosmic` (9)
-  - `Equipment Level Mode`: `Off` • `Minimum Level` • `Exact Target Level` (`Lv.1` up to `Lv.90`)
-- **Material / Gem / Rune Overrides:** Independent `Grade Mode` and `Target Grade` (`Common` -> `Cosmic`).
-- **Granular Per-Chest Filters (7 Toggles):** Enable or keep vanilla independently for:
-  1. `Normal Stage - Normal Chest`
-  2. `Normal Stage - Stage Boss Chest`
-  3. `Normal Stage - Act Boss Chest`
-  4. `Plaguelands - Normal Chest`
-  5. `Plaguelands - Stage Boss Chest`
-  6. `Plaguelands - Act Boss Chest`
-  7. `Event Stage - All Chests`
+- **Cube EXP Multiplier** & **Set Cube EXP** (`Toggle + Float`).
+- **Set Min Armor** (`Toggle + Float`).
+- **Experimental Group (Master):** Experimental toggles and the offline **Chest Item Grade & Level Modifier** (customize Equipment & Material/Gem/Rune grade from `Common` to `Cosmic`, Equipment level `Lv.1`–`Lv.90`, and granular per-chest toggles across Normal, Plaguelands, and Event stages).
 
 </details>
 
@@ -293,7 +306,7 @@
 
 ## 🎨 UI Themes & Customization
 
-The trainer ships with **9 hand-crafted color palettes** (7 Dark, 2 Light). When built with **Allow User Theme Switch**, clicking **`Theme`** in the header lets you preview and switch themes in real time, saving your preference automatically to `%LocalAppData%\TBHTrainer\theme.txt`.
+The trainer ships with **9 built-in color palettes** (7 Dark, 2 Light). Click **`Theme`** in the header to preview and switch themes in real time — your choice is saved automatically to `%LocalAppData%\TBHTrainer\theme.txt`.
 
 | # | Theme Name | Mode | Palette Overview |
 | :-: | :--- | :---: | :--- |
@@ -309,34 +322,67 @@ The trainer ships with **9 hand-crafted color palettes** (7 Dark, 2 Light). When
 
 ---
 
-## 🛠️ Modular Builder & Security Architecture
+## 🚀 Getting Started
 
-The trainer binary is produced by a custom PowerShell + `csc.exe` (`.NET Framework 4.x x64`) build pipeline (`build.ps1`) featuring:
+### 1. How to Open (First Launch & SmartScreen)
 
-1. **Interactive Console Feature Tree (Step 1/2)**
-   - Browse the full `Tab → Section Card → Feature Item` hierarchy in the terminal (`Space` toggle, `E`/`C` expand/collapse all, `A`/`N` select all/none) and persist choices in `build_selection.json`.
-   - Automatically resolves and bundles required parent dependencies (`ParentChain`) and live HP telemetry pointers, stripping unselected cheats from the final binary.
-2. **Interactive Theme Selector (Step 2/2)**
-   - Lock the compiled `.exe` to any of the 9 themes, or choose **`Allow User Theme Switch`** (`0`) to embed the live theme switcher.
-   - Supports non-interactive flags for automation: `-All`, `-Quick`, `-Theme <id>`, and `-OutExe <path>`.
-3. **GZip + AES-256-CBC Payload Vault**
-   - Selected feature payloads and active UI IDs are compressed with `GZipStream` and encrypted with per-build random 256-bit `AES-CBC` keys + random 16-byte IVs, with build keys XOR-masked at compile time and wiped from memory after decryption.
+1. Download **`TBHTrainer_Licensed.exe`** from the [**Latest Release**](https://github.com/Zenalghi/TBH-Trainer/releases/latest) *(older versions: [all releases](https://github.com/Zenalghi/TBH-Trainer/releases))*.
+2. *(Optional)* Right-click the file → **Properties** → check **Unblock** → **OK**.
+3. Launch **`TBHTrainer_Licensed.exe`**.
+   - **Windows SmartScreen:** Because this is a new, unsigned indie app, Windows may show *"Windows protected your PC"*. Click **More info → Run anyway**.
+   - The `.exe` contains **no local cheat payload** — it verifies your license and runs safely in memory. You do **not** need to disable Windows Defender.
+
+### 2. How to Buy & Activate (Instant 24/7 — No Waiting!)
+
+1. Purchase the **All-Access Edition ($15 one-time)** on Ko-fi: **[https://ko-fi.com/s/34d2a1b1a3](https://ko-fi.com/s/34d2a1b1a3)** *(or click **`Open Ko-fi Shop (Get License Key)`** inside the trainer)*.
+2. Open **`TBHTrainer_Licensed.exe`** on the PC you want to use.
+3. Click **`Already Paid on Ko-fi? Instant Claim (24/7)`**.
+4. Enter your **Ko-fi checkout email** and the **Transaction / Order ID** from your receipt email.
+5. Click **`Claim Key & Open Trainer`** — your personal key (`TBH-XXXXX-...`) automatically binds to your PC and opens the trainer immediately!
+6. Next time you launch, your key is saved locally — just click **`Verify & Open Trainer`**.
+
+*(Prefer manual activation or have a tester key? Paste your key in section **`1. Have an Access Key?`**, or use **`Send Access Request`**.)*
+
+### 3. How to Use & Quick Tips
+
+1. Launch **TaskBar Hero** first, then open the trainer — it attaches automatically (or click **`Re-Attach`** if you restart the game).
+2. Use the **`EN` / `ID`** button in the top-right corner to switch between English and Indonesian anytime, and **`Theme`** to pick from 9 themes.
+3. Use the **Filter** box to quickly search any feature by name or ID.
+4. Enable your favorite toggles & values, then click **`Save Preset`** and switch on **`Auto-Enable Preset on Attach`** so everything loads automatically next session.
+5. Click **`Restore All`** anytime to cleanly disable all active hooks and return game memory to normal.
+6. If something fails, click **`Log (N)`** in the bottom-right corner to view and copy the exact error line.
 
 ---
 
-## 🚀 Getting Started (Tester Release)
+## Requirements
 
-### Requirements
 - **OS:** Windows 10 / 11 (64-bit)
 - **Runtime:** .NET Framework 4.x *(built into Windows 10/11)*
-- **Target Game:** *TaskBar Hero* (`TaskBarHero.exe`)
+- **Network:** Active internet connection for license verification & encrypted payload delivery
+- **Game:** *TaskBar Hero* (Steam) — *check the [latest release notes](https://github.com/Zenalghi/TBH-Trainer/releases/latest) for the supported game version (currently `v1.4.3+`)*
 
-### How to Use
-1. Download the `.exe` from the [**Latest Release**](https://github.com/Zenalghi/TBH-Trainer/releases/latest) (older versions: [all releases](https://github.com/Zenalghi/TBH-Trainer/releases)). Check the release notes for the supported *TaskBar Hero* version.
-2. Launch **TaskBar Hero** (`TaskBarHero.exe`).
-3. Run the downloaded `TBH-Trainer-*.exe` *(run as Administrator if the game is running elevated)*. On first launch, complete **Access Verification**: copy your HWID, then enter your Access Key (or send an access request).
-4. Confirm the header status turns green: `Attached TaskBarHero.exe (PID ...)`.
-5. Toggle features as needed, use the top-right search box to filter, or click **`Restore All`** before closing to cleanly revert all memory hooks.
+---
 
-> [!WARNING]
-> **Disclaimer:** This project is intended strictly for single-player / offline experimentation, quality-of-life testing, and educational reverse-engineering research. Features marked *Experimental* or *Offline Only* should not be used in online/ranked environments. Use at your own risk and back up your game saves before testing.
+## ❓ FAQ & Troubleshooting
+
+- **Do I need Cheat Engine installed?**
+  No — the trainer is 100% standalone.
+- **Do I need to re-download when the game updates?**
+  Usually **no** — offset/script updates are delivered straight from the cloud server!
+- **My Ko-fi claim says "Order not found yet"?**
+  Wait 1 minute for the webhook to finish, double-check you entered the exact checkout email & Transaction/Order ID, or use **`Send Access Request`** with your Ko-fi email in the note.
+- **I changed PCs / hardware and got HWID mismatch?**
+  You get **1 free HWID reset**; additional resets are **$0.50**. Contact me with your license label/email.
+- **App shows "Waiting for TaskBarHero.exe"?**
+  Make sure the game is open and click **`Re-Attach`**.
+- **Want to test before buying?**
+  Check the pinned comment on YouTube or DM me for limited free **7-day tester keys** (when available).
+
+---
+
+## ⚠️ Terms & Disclaimer
+
+- **License Policy:** Strictly **1 Access Key = 1 PC (HWID-locked)**. Sharing or reselling keys results in immediate revocation.
+- **Refunds:** No refunds once a license key has been claimed or bound to a PC (HWID).
+- **Permanent / As-Is:** One-time payment grants unlimited time access while the game and license server remain compatible. *TaskBar Hero* is a free-to-play game and future updates are provided on a best-effort basis.
+- **Use at your own risk:** Server-side values and any game account actions are the buyer's responsibility. Back up your game saves before experimenting with *Untested* or *Offline Only* features.
