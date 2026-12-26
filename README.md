@@ -37,7 +37,7 @@
   <br />
   <sub><b>TBH Trainer (All-Access)</b> running alongside <i>TaskBar Hero</i> — live Hero/Enemy HP telemetry, preset bar, feature tabs, and the Midnight Slate theme.</sub>
   <br /><br />
-  <img src="assets/Access-verify-key-trainer.png" alt="TBH Trainer Access Verification and license claim dialog" width="100%" />
+  <img src="assets/Access-verify-trainer.png" alt="TBH Trainer Access Verification and license claim dialog" width="100%" />
   <br />
   <sub><b>Access Verification</b> — HWID-locked license dialog with direct <i>Ko-fi Shop (Global / USD)</i>, <i>Lynk.id (ID / QRIS)</i>, <i>Instant Claim (24/7)</i>, manual Access Key entry, and Access Request submission.</sub>
 </div>
