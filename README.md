@@ -9,12 +9,15 @@
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078D6?style=for-the-badge&logo=windows&logoColor=white)](#requirements)
 [![Framework](https://img.shields.io/badge/.NET%20Framework-4.x%20WPF-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](#requirements)
 [![Themes](https://img.shields.io/badge/UI%20Themes-9%20Built--in%20%7C%20EN%20%2F%20ID-A78BFA?style=for-the-badge)](#ui-themes--customization)
-[![Buy License](https://img.shields.io/badge/Ko--fi-All--Access%20%2415-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/s/34d2a1b1a3)
+[![Buy License (Ko-fi)](https://img.shields.io/badge/Ko--fi-Global%20%2F%20USD%20%2415-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/s/34d2a1b1a3)
+[![Buy License (Lynk.id)](https://img.shields.io/badge/Lynk.id-Indonesia%20%2F%20QRIS-10B981?style=for-the-badge&logoColor=white)](https://lynk.id/etzy71)
 
 *Standalone Windows x64 trainer for **TaskBar Hero** — **no Cheat Engine required**. Built for both dungeon pushing and long AFK farming sessions, with a **bilingual UI (`EN` / `ID`)**, **9 switchable themes**, live Hero/Enemy HP meters, search filter, and **one-click auto-apply presets**.*
 
 > **Download:** Grab `TBHTrainer_Licensed.exe` from the [**Latest Release**](https://github.com/Zenalghi/TBH-Trainer/releases/latest) *(all versions: [Releases](https://github.com/Zenalghi/TBH-Trainer/releases))*.
-> **Buy License Key ($15 One-Time / Instant 24/7 Claim):** [ko-fi.com/s/34d2a1b1a3](https://ko-fi.com/s/34d2a1b1a3)
+> **Buy License Key (One-Time / Instant 24/7 Claim):**
+> - **Global (USD):** [ko-fi.com/s/34d2a1b1a3](https://ko-fi.com/s/34d2a1b1a3)
+> - **Indonesia (QRIS / IDR):** [lynk.id/etzy71](https://lynk.id/etzy71)
 
 </div>
 
@@ -34,9 +37,9 @@
   <br />
   <sub><b>TBH Trainer (All-Access)</b> running alongside <i>TaskBar Hero</i> — live Hero/Enemy HP telemetry, preset bar, feature tabs, and the Midnight Slate theme.</sub>
   <br /><br />
-  <img src="assets/Access-verify-key-trainer.png" alt="TBH Trainer Access Verification and Ko-fi license claim dialog" width="100%" />
+  <img src="assets/Access-verify-key-trainer.png" alt="TBH Trainer Access Verification and license claim dialog" width="100%" />
   <br />
-  <sub><b>Access Verification</b> — HWID-locked license dialog with direct <i>Open Ko-fi Shop</i>, <i>Instant Claim (24/7)</i>, manual Access Key entry, and Access Request submission.</sub>
+  <sub><b>Access Verification</b> — HWID-locked license dialog with direct <i>Ko-fi Shop (Global / USD)</i>, <i>Lynk.id (ID / QRIS)</i>, <i>Instant Claim (24/7)</i>, manual Access Key entry, and Access Request submission.</sub>
 </div>
 
 ---
@@ -48,7 +51,7 @@
 | **🔌 Standalone Native Engine** | Single `x64` executable using WPF + Win32 APIs — **no Cheat Engine** or extra runtime installer required. |
 | **☁️ Cloud Payload & Updates** | No local cheat payload is stored inside the `.exe`; scripts and offsets are delivered encrypted in memory from the cloud server, so game updates rarely require re-downloading. |
 | **🎯 Auto-Attach & Live Telemetry** | Automatically attaches to `TaskBarHero.exe`, displays real-time **Hero HP** and **Target Enemy HP** bars, live hook/debug counters, and an instant **Filter** box by name or ID. |
-| **🔑 HWID-Locked License & 24/7 Claim** | Secure **1 PC (HWID)** licensing with **Instant 24/7 Ko-fi Claim**, manual Access Key verification, or **Send Access Request** directly inside the app. |
+| **🔑 HWID-Locked License & 24/7 Claim** | Secure **1 PC (HWID)** licensing with **Instant 24/7 Claim** for **Ko-fi (Global / USD)** and **Lynk.id (ID / QRIS)**, manual Access Key verification, or **Send Access Request** directly inside the app. |
 | **💾 Auto-Apply Presets** | Configure your favorite toggles and values once, click **`Save Preset`**, and enable **`Auto-Enable Preset on Attach`** for hands-free next sessions. |
 | **🌐 Bilingual UI (`EN` / `ID`)** | Switch between **English** and **Indonesian** anytime from the top-right header toggle. |
 | **🎨 9 Built-in Themes** | Includes 7 dark & 2 light themes with live switching and persistent selection (`%LocalAppData%\TBHTrainer\theme.txt`). |
@@ -65,7 +68,7 @@
 | :--- | :--- |
 | **Combat & Survival** | Infinite Hero HP, Zero Skill Cooldown (Hero Only), Unlimited Summons (Crossbow Turret & Flame Hydra), Move Speed Multiplier, Set Min Attack Speed, Monster Control (Full HP / Damage Mult / Instant Kill), Guaranteed 100% Crit (+ disable monster/boss crits), Fast Hero Revive Cooldown (all heroes) |
 | **Automation & QoL** | Smart Auto-Stash & Cross-Page Auto-Sort (Stash 1..7 + Material Stash, rarity High → Low, pause while Cube UI is open, periodic sweep), Auto-Synthesis Cube (Auto-Fill 9, Combine, Undo, Auto-Cycle 5 categories, Include Stash, Level Filter, Single/Continuous, Auto-Confirm result, ~20s anti-stuck timeout), Fast Wave & Stage Transition (+ closer enemy/boss spawn X), Fast Auto-Open Chests (incl. Shining Rift), Auto-Confirm Warning / Server Error Popups & *"No response / Retrying"* overlay |
-| **Economy & Progression** | Money Tools (Multiplier, Increase, Kill Setter, Rune Set/Infinite), EXP & Skill Multipliers, Skill Point Tools (Master, Setter, Infinite), Contamination Controls |
+| **Economy & Progression** | Money Tools (Multiplier, Increase, Kill Setter, Rune Set/Infinite), EXP & Skill Multipliers, Skill Point Tools (Master, Setter, Infinite) |
 | **Account Unlockers** | All Stash Slots (7 Tabs) & Inventory Slots, Outfits/Skins, Pets (+ passives), Heroes (incl. DLC), Material Stash *(use with caution if not owned)* |
 | **System & Visuals** | Speedguard Protection, Free Camera Zoom, Custom Taskbar Window Scale Unlocker, Giant/Tiny Unit Scale, Disable Screen Shake |
 
@@ -171,22 +174,6 @@
 | **Skill Point Cheat (Master)** | `Master Toggle` | Master hook for Skill Point overrides. |
 | **Skill Setter** | `Toggle + Int` | Sets Skill Points to a specific amount (default hint: `99`). |
 | **Infinite Skill Points** | `Toggle` | Prevents Skill Points from depleting when upgrading skills. |
-
-</details>
-
-<details>
-<summary><b>Contamination</b> — Capacity clamping, cooldown bypass, and drain freeze</summary>
-
-| Feature | Type | Description |
-| :--- | :--- | :--- |
-| **Infinite Contamination** | `Master Toggle` | Master hook for Contamination management. |
-| **Clamp Read >= Minimum** | `Dropdown` | Ensures read Contamination never drops below your configured minimum. |
-| **Use Max Capacity if Higher** | `Dropdown` | Automatically uses max capacity if it exceeds the target value. |
-| **Minimum / Target Contamination Value** | `Integer` | Target Contamination floor value. |
-| **Block Server Decrease / Lock Stored** | `Dropdown` | Blocks server-side reductions and locks stored Contamination. |
-| **Bypass Entry Cooldown** | `Dropdown` | Removes entry cooldown restrictions. |
-| **Freeze Stage Drain** | `Dropdown` | Stops Contamination from draining during stage runs. |
-| **[Debug] Live Hook Hits** | `Read-Only` | Live execution counter for the Contamination hook. |
 
 </details>
 
@@ -334,10 +321,12 @@ The trainer ships with **9 built-in color palettes** (7 Dark, 2 Light). Click **
 
 ### 2. How to Buy & Activate (Instant 24/7 — No Waiting!)
 
-1. Purchase the **All-Access Edition ($15 one-time)** on Ko-fi: **[https://ko-fi.com/s/34d2a1b1a3](https://ko-fi.com/s/34d2a1b1a3)** *(or click **`Open Ko-fi Shop (Get License Key)`** inside the trainer)*.
+1. Purchase the **All-Access Edition (one-time payment)** from either store *(or click **`Ko-fi Shop (Global / USD)`** / **`Lynk.id (ID / QRIS)`** inside the trainer)*:
+   - **Global (USD — $15):** **[https://ko-fi.com/s/34d2a1b1a3](https://ko-fi.com/s/34d2a1b1a3)**
+   - **Indonesia (QRIS / IDR):** **[https://lynk.id/etzy71](https://lynk.id/etzy71)**
 2. Open **`TBHTrainer_Licensed.exe`** on the PC you want to use.
-3. Click **`Already Paid on Ko-fi? Instant Claim (24/7)`**.
-4. Enter your **Ko-fi checkout email** and the **Transaction / Order ID** from your receipt email.
+3. Click **`Already Paid (Ko-fi / Lynk)? Instant Claim (24/7)`**.
+4. Enter your **checkout email** *(Ko-fi or Lynk.id)* and the **Transaction / Order / Ref ID** from your receipt email.
 5. Click **`Claim Key & Open Trainer`** — your personal key (`TBH-XXXXX-...`) automatically binds to your PC and opens the trainer immediately!
 6. Next time you launch, your key is saved locally — just click **`Verify & Open Trainer`**.
 
@@ -369,8 +358,8 @@ The trainer ships with **9 built-in color palettes** (7 Dark, 2 Light). Click **
   No — the trainer is 100% standalone.
 - **Do I need to re-download when the game updates?**
   Usually **no** — offset/script updates are delivered straight from the cloud server!
-- **My Ko-fi claim says "Order not found yet"?**
-  Wait 1 minute for the webhook to finish, double-check you entered the exact checkout email & Transaction/Order ID, or use **`Send Access Request`** with your Ko-fi email in the note.
+- **My Ko-fi / Lynk.id claim says "Order not found yet"?**
+  Wait 1 minute for the webhook to finish, double-check you entered the exact checkout email & Transaction / Order / Ref ID, or use **`Send Access Request`** with your checkout email and Order/Ref ID in the note.
 - **I changed PCs / hardware and got HWID mismatch?**
   You get **1 free HWID reset**; additional resets are **$0.50**. Contact me with your license label/email.
 - **App shows "Waiting for TaskBarHero.exe"?**
