@@ -30,6 +30,17 @@
 
 ---
 
+## 🆕 What's New in v1.4.4
+
+- Full compatibility update for **TaskBar Hero `v1.4.4`**, with rebuilt update-resistant AOB signatures and dynamic pointer anchors.
+- **Fixed Game Crashes:** **Guaranteed 100% Crit (Hero Only & Crit Flood)** and **Auto-Synthesis Cube (Auto-Fill 9 + Combine + Undo + Cycle)**.
+- **Fixed Broken / Missing Hooks:** **Monster Cheat**, **Unlimited Summons (Crossbow Turret & Flame Hydra)**, **Infinite Contamination**, **Fast Wave & Stage Transition**, **Fast Auto-Open Chest Speed**, **Smart Auto-Stash & Auto-Sort (Stash 1..4/7 Only)**, **Unlock All Stash Slots, 7 Stash Tabs & Inventory Slots**, **Anti-Cheat & Speedhack Guard Bypass**, and **Giant / Tiny Unit Scale (Hero, Pets & Monsters)**.
+- **Additional Sync Updates:** Refreshed **Spawn Distance**, **Auto-Confirm Warning Popups**, and **Chest Item Grade & Level Modifier**, and verified live in Dungeon & Stage 3-10 Boss combat.
+
+> **Note:** Cloud payload offsets are updated server-side, so existing license keys continue working on `v1.4.4` right away. Grab the latest `TBHTrainer_Licensed.exe` from the [**v1.4.4 Release**](https://github.com/Zenalghi/TBH-Trainer/releases/tag/v1.4.4) if you want the updated `v1.4.4` window label.
+
+---
+
 ## 📸 Preview
 
 <div align="center">
@@ -348,7 +359,7 @@ The trainer ships with **9 built-in color palettes** (7 Dark, 2 Light). Click **
 - **OS:** Windows 10 / 11 (64-bit)
 - **Runtime:** .NET Framework 4.x *(built into Windows 10/11)*
 - **Network:** Active internet connection for license verification & encrypted payload delivery
-- **Game:** *TaskBar Hero* (Steam) — *check the [latest release notes](https://github.com/Zenalghi/TBH-Trainer/releases/latest) for the supported game version (currently `v1.4.3+`)*
+- **Game:** *TaskBar Hero* (Steam) — *check the [latest release notes](https://github.com/Zenalghi/TBH-Trainer/releases/latest) for the supported game version (currently `v1.4.4+`)*
 
 ---
 
